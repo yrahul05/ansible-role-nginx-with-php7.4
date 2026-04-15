@@ -1,0 +1,30 @@
+galaxy_info:
+  author: Manoj
+  description: An Ansible role that installs and configures Nginx with PHP 7.4.
+  company: Company_Name
+
+  license: MIT
+
+  min_ansible_version: 2.9
+
+  platforms:
+    - name: Ubuntu
+      versions:
+        - focal
+        - bionic
+    - name: Debian
+      versions:
+        - buster
+        - bullseye
+
+  galaxy_tags:
+    - nginx
+    - php
+    - php-fpm
+    - webserver
+    - ubuntu
+    - debian
+    - php74
+    - configuration
+
+dependencies: []
